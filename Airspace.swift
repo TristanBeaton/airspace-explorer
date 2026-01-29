@@ -112,27 +112,27 @@ final class Airspace {
     }
 
     private func point(center: CLLocationCoordinate2D, angle: Int, radius: Double) -> Coordinate {
-
         let centerMP = MKMapPoint(center)
-
-        var r = MKMapPointsPerMeterAtLatitude(center.latitude) * radius * 1852
-
+        let radiusMeters = radius * 1852
+        
+        var r = MKMapPointsPerMeterAtLatitude(center.latitude) * radiusMeters
+        
         var mp = MKMapPoint(
             x: r * cos(Double(angle - 90) * .pi / 180.0) + centerMP.x,
             y: r * sin(Double(angle - 90) * .pi / 180.0) + centerMP.y)
-
+        
         var distance = centerMP.distance(to: mp)
-
-        while Int(round(distance)) != Int(round(radius * 1852)) {
-
-            r = radius * 1852 / distance * r
-
+        
+        while Int(round(distance)) != Int(round(radiusMeters)) {
+            r = radiusMeters / distance * r
+            
             mp = MKMapPoint(
                 x: r * cos(Double(angle - 90) * .pi / 180.0) + centerMP.x,
                 y: r * sin(Double(angle - 90) * .pi / 180.0) + centerMP.y)
+            
             distance = centerMP.distance(to: mp)
         }
-
+        
         return Coordinate(coordinate: mp.coordinate)
     }
 }
