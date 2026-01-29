@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="11762" systemVersion="16C68" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="Vgv-Xj-9ga">
+    <device id="retina4_0" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="11757"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Quicksand-Medium.ttf">
+            <string>Quicksand-Medium</string>
+        </array>
+        <array key="Quicksand-Regular.ttf">
+            <string>Quicksand-Regular</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <!--Airspaces-->
+        <scene sceneID="YLq-uZ-OFM">
+            <objects>
+                <tableViewController id="QGh-S2-IcO" customClass="AirspaceTypeViewController" customModule="Airspace" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="0gA-Kq-prc">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="type" rowHeight="50" id="TLA-Cx-BM3" customClass="AirspaceCell" customModule="Airspace" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="28" width="320" height="50"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="TLA-Cx-BM3" id="8sN-EX-Uaj">
+                                    <rect key="frame" x="0.0" y="0.0" width="287" height="49.5"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="MKz-pI-YgW">
+                                            <rect key="frame" x="50" y="15.5" width="237" height="19"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" tag="10" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Controlled Areas (CTA)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kdr-6D-8bi">
+                                                    <rect key="frame" x="0.0" y="0.0" width="237" height="19"/>
+                                                    <fontDescription key="fontDescription" name="Quicksand-Medium" family="Quicksand" pointSize="15"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </stackView>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstItem="MKz-pI-YgW" firstAttribute="leading" secondItem="8sN-EX-Uaj" secondAttribute="leading" constant="50" id="CKq-cI-H00"/>
+                                        <constraint firstItem="MKz-pI-YgW" firstAttribute="centerY" secondItem="8sN-EX-Uaj" secondAttribute="centerY" id="RV4-3q-Yku"/>
+                                        <constraint firstAttribute="trailing" secondItem="MKz-pI-YgW" secondAttribute="trailing" id="kFr-2e-K9a"/>
+                                    </constraints>
+                                </tableViewCellContentView>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                            </tableViewCell>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="cell" textLabel="QNJ-yo-Pzh" rowHeight="50" style="IBUITableViewCellStyleDefault" id="JJH-dw-n0Z">
+                                <rect key="frame" x="0.0" y="78" width="320" height="50"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="JJH-dw-n0Z" id="RTv-gB-x93">
+                                    <rect key="frame" x="0.0" y="0.0" width="287" height="49"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="QNJ-yo-Pzh">
+                                            <rect key="frame" x="15" y="0.0" width="270" height="49"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <fontDescription key="fontDescription" name="Quicksand-Medium" family="Quicksand" pointSize="15"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                </tableViewCellContentView>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <connections>
+                                    <segue destination="Gna-d9-i1s" kind="show" identifier="showIds" id="eJq-gK-6y4"/>
+                                </connections>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="QGh-S2-IcO" id="htz-Th-LiR"/>
+                            <outlet property="delegate" destination="QGh-S2-IcO" id="bCT-b5-Zv8"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Airspaces" id="4nm-TY-7su"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="XuE-fG-Ena" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="916.875" y="-574.64788732394368"/>
+        </scene>
+        <!--Airspace View Controller-->
+        <scene sceneID="OVa-4u-3of">
+            <objects>
+                <tableViewController id="Gna-d9-i1s" customClass="AirspaceViewController" customModule="Airspace" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="2PV-Vg-gtC">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="blue" indentationWidth="10" reuseIdentifier="airspace" rowHeight="50" id="vPT-Pv-hq3" customClass="AirspaceCell" customModule="Airspace" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="28" width="320" height="50"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="vPT-Pv-hq3" id="4Gl-zy-jrp">
+                                    <rect key="frame" x="0.0" y="0.0" width="320" height="49.5"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="TyP-GA-oWE">
+                                            <rect key="frame" x="50" y="7" width="262" height="37"/>
+                                            <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" tag="10" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="NZA659_D" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="14" translatesAutoresizingMaskIntoConstraints="NO" id="kPV-Dz-FHl">
+                                                    <rect key="frame" x="0.0" y="0.0" width="75" height="37"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="75" id="U93-dA-Eif"/>
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" name="Quicksand-Medium" family="Quicksand" pointSize="15"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="K6P-SJ-IW5">
+                                                    <rect key="frame" x="83" y="0.0" width="179" height="37"/>
+                                                    <subviews>
+                                                        <label opaque="NO" userInteractionEnabled="NO" tag="20" contentMode="left" horizontalHuggingPriority="251" text="Auckland (CTA/C)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7vo-Mh-BNy">
+                                                            <rect key="frame" x="0.0" y="0.0" width="179" height="19.5"/>
+                                                            <fontDescription key="fontDescription" name="Quicksand-Medium" family="Quicksand" pointSize="15"/>
+                                                            <nil key="textColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" tag="30" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="SFC - 9500FT" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5md-o3-s1J">
+                                                            <rect key="frame" x="0.0" y="19.5" width="179" height="17.5"/>
+                                                            <fontDescription key="fontDescription" name="Quicksand-Regular" family="Quicksand" pointSize="14"/>
+                                                            <nil key="textColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="36.5" id="QJG-UZ-gzW"/>
+                                            </constraints>
+                                        </stackView>
+                                    </subviews>
+                                    <color key="tintColor" red="0.84867018459999999" green="0.13601735230000001" blue="0.16597601770000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <constraints>
+                                        <constraint firstAttribute="trailing" secondItem="TyP-GA-oWE" secondAttribute="trailing" constant="8" id="0SY-Uo-IBt"/>
+                                        <constraint firstItem="TyP-GA-oWE" firstAttribute="top" secondItem="4Gl-zy-jrp" secondAttribute="top" constant="6.5" id="KmQ-DT-9jg"/>
+                                        <constraint firstItem="TyP-GA-oWE" firstAttribute="leading" secondItem="4Gl-zy-jrp" secondAttribute="leading" constant="50" id="Sqo-xd-7jT"/>
+                                    </constraints>
+                                </tableViewCellContentView>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <color key="tintColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="Gna-d9-i1s" id="gou-LY-Jdr"/>
+                            <outlet property="delegate" destination="Gna-d9-i1s" id="sqx-c7-7bi"/>
+                        </connections>
+                    </tableView>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="AZf-nZ-gQT" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1879" y="-575"/>
+        </scene>
+        <!--Map View Controller-->
+        <scene sceneID="JZE-C4-NPB">
+            <objects>
+                <viewController storyboardIdentifier="MapViewController" id="QGE-QO-FAz" customClass="MapViewController" customModule="Airspace" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="pKX-sf-0jB"/>
+                        <viewControllerLayoutGuide type="bottom" id="yb1-9U-uO7"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="7mu-KO-k2J">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" mapType="standard" translatesAutoresizingMaskIntoConstraints="NO" id="Iwf-gw-JXu">
+                                <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                                <connections>
+                                    <outlet property="delegate" destination="QGE-QO-FAz" id="h1N-4X-6pI"/>
+                                </connections>
+                            </mapView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstItem="Iwf-gw-JXu" firstAttribute="bottom" secondItem="yb1-9U-uO7" secondAttribute="top" id="DLg-ts-6Gn"/>
+                            <constraint firstItem="Iwf-gw-JXu" firstAttribute="leading" secondItem="7mu-KO-k2J" secondAttribute="leading" id="KxQ-np-o8u"/>
+                            <constraint firstAttribute="trailing" secondItem="Iwf-gw-JXu" secondAttribute="trailing" id="sJ8-5j-AfB"/>
+                            <constraint firstItem="Iwf-gw-JXu" firstAttribute="top" secondItem="7mu-KO-k2J" secondAttribute="top" id="sfK-6f-6fX"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="map" destination="Iwf-gw-JXu" id="5Us-cQ-hzv"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yST-6F-ZXS" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2673.75" y="-574.64788732394368"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Airspace" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="y3c-jy-aDJ"/>
+                        <viewControllerLayoutGuide type="bottom" id="wfy-db-euE"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" mapType="standard" translatesAutoresizingMaskIntoConstraints="NO" id="l4k-sS-yg9">
+                                <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                                <connections>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="FlL-51-Nme"/>
+                                </connections>
+                            </mapView>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="l4k-sS-yg9" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="KHi-fE-Eee"/>
+                            <constraint firstItem="l4k-sS-yg9" firstAttribute="bottom" secondItem="wfy-db-euE" secondAttribute="top" id="PQi-xO-EUj"/>
+                            <constraint firstItem="l4k-sS-yg9" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="ZHD-ut-sZn"/>
+                            <constraint firstAttribute="trailing" secondItem="l4k-sS-yg9" secondAttribute="trailing" id="pCe-xR-yCc"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="map" destination="l4k-sS-yg9" id="q5e-4U-7tP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-81" y="183"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="h4D-3o-qOE">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Vgv-Xj-9ga" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Zih-FS-Emn">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textAttributes key="titleTextAttributes">
+                            <fontDescription key="fontDescription" name="Quicksand-Medium" family="Quicksand" pointSize="16"/>
+                        </textAttributes>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="QGh-S2-IcO" kind="relationship" relationship="rootViewController" id="Fwq-Ee-67R"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="gl0-OS-xjW" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-80.625" y="-574.64788732394368"/>
+        </scene>
+    </scenes>
+</document>
